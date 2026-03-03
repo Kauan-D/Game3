@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Jogo do Número Screto</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>Bem-vindo a perca de dinheiro2.0</h1>
+        <div class="resultado">
+            <input type="number" id="palpite" placeholder="aposta ai">
+            <p id="batata">resultado é:</p>
+            <img id="mine" scr="https://tenor.com/search/dancing-rat-gifs" alt="">
+        </div>
+        <div class="botao">
+            <p>escolha quantos reais vai perder, entre 1 a 10, tendo 4 tentativas.</p>
+            <button onclick="start()">Start</button>
+            <button onclick="reset()">Reset</button>
+        </div>
+        <audio id="acertou" src="som1.mp3"></audio>
+        <audio id="erro" src="som2.mp3"></audio>
+        <audio id="alarm" src="rat.mp3"></audio>
+        <audio id="gameOver" src="ticnic.mp3"></audio>
+        <script src="script.js"></script>
+    </body>
+</html> 
